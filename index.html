@@ -170,7 +170,7 @@ function lukis(){
  if(kini<0){bina(L.length);
   s.append(el('h1',{textContent:CFG.tajuk}),el('p',{className:'nota',textContent:`${CFG.subtajuk} (${CFG.tempoh}).`}),
    el('ul',{className:'janji'},el('li',{textContent:'Nama, e-mel, nombor pekerja dan jabatan tidak diminta atau direkodkan.'}),
-    el('li',{textContent:'Hanya jantina ditanya, dan dapatan dibentangkan secara keseluruhan dan mengikut jantina.'}),
+    // el('li',{textContent:'Hanya jantina ditanya, dan dapatan dibentangkan secara keseluruhan dan mengikut jantina.'}),
     el('li',{textContent:`${L.length} langkah ringkas. Setiap jawapan membina sebahagian Kulim bandar pintar, dan bandar anda akan menyala di penghujungnya.`})),kaki(true,'Mula')[0]);return}
  if(l.j==='profil'){
   const [k,u]=kaki(J.jantina),c=el('div',{className:'cips'},...CFG.jantina.map(t=>{const b=el('button',{className:'cip',textContent:t,'aria-pressed':J.jantina===t});b.onclick=()=>{J.jantina=t;c.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));u.disabled=false};return b}));
